@@ -1,4 +1,4 @@
-let move_speed = 3, grativy = 0.5;
+let move_speed = 1.5, grativy = 0.2;
 let bird = document.querySelector('.bird');
 let img = document.getElementById('bird-1');
 let sound_point = new Audio('sounds effect/point.mp3');
@@ -99,12 +99,12 @@ function play(){
 
     let pipe_seperation = 0;
 
-    let pipe_gap = 35;
+    let pipe_gap = 55;
 
     function create_pipe(){
         if(game_state != 'Play') return;
 
-        if(pipe_seperation > 115){
+        if(pipe_seperation > 180){
             pipe_seperation = 0;
 
             let pipe_posi = Math.floor(Math.random() * 43) + 8;
